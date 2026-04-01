@@ -1,0 +1,26 @@
+.status-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.status-todo {
+  color: var(--status-todo);
+}
+
+.status-inprogress {
+  color: var(--status-inprogress);
+}
+
+.status-done {
+  color: var(--status-done);
+}
+
+.status-backlog {
+  color: var(--status-backlog);
+}
+
+.status-cancelled {
+  color: var(--status-cancelled);
+}

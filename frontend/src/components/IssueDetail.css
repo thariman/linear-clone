@@ -1,0 +1,266 @@
+.issue-detail-layout {
+  display: flex;
+  height: 100%;
+}
+
+.issue-detail-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  min-width: 0;
+}
+
+.issue-detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border-color);
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.topbar-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  min-width: 0;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  transition: background-color 0.1s;
+}
+
+.back-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.breadcrumb-team {
+  color: var(--text-muted);
+}
+
+.breadcrumb-sep {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.breadcrumb-id {
+  color: var(--text-muted);
+}
+
+.breadcrumb-title {
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  transition: background-color 0.1s, color 0.1s;
+}
+
+.action-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.issue-detail-content {
+  padding: 32px 48px;
+  flex: 1;
+}
+
+.issue-detail-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  cursor: text;
+  line-height: 1.3;
+}
+
+.issue-title-input {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 0;
+  line-height: 1.3;
+  background: transparent;
+  border-bottom: 2px solid var(--accent-purple);
+}
+
+.issue-detail-desc {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.7;
+  cursor: text;
+  min-height: 60px;
+  white-space: pre-wrap;
+}
+
+.issue-desc-input {
+  font-size: 14px;
+  color: var(--text-primary);
+  width: 100%;
+  line-height: 1.7;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-input);
+  resize: vertical;
+  min-height: 120px;
+}
+
+.placeholder-text {
+  color: #4b5563;
+  font-style: italic;
+}
+
+.issue-detail-sidebar {
+  width: 260px;
+  min-width: 260px;
+  border-left: 1px solid var(--border-color);
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.sidebar-section {
+  margin-bottom: 16px;
+}
+
+.sidebar-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.property-row {
+  display: flex;
+  align-items: center;
+  padding: 4px 0;
+  min-height: 30px;
+  gap: 8px;
+}
+
+.property-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.property-dropdown-wrapper {
+  position: relative;
+}
+
+.property-value-btn {
+  font-size: 13px;
+  color: var(--text-primary);
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  white-space: nowrap;
+}
+
+.property-value-btn:hover {
+  background-color: var(--bg-hover);
+}
+
+.property-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background-color: var(--bg-modal);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 4px;
+  min-width: 160px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  z-index: 100;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  border-radius: 4px;
+  text-align: left;
+  transition: background-color 0.1s, color 0.1s;
+}
+
+.dropdown-item:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.dropdown-item.active {
+  color: var(--text-primary);
+  background-color: var(--bg-active);
+}
+
+.property-input {
+  font-size: 13px;
+  color: var(--text-secondary);
+  background-color: transparent;
+  padding: 2px 0;
+  text-align: left;
+  max-width: 130px;
+}
+
+.property-input::placeholder {
+  color: var(--text-muted);
+}
+
+.add-property-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 4px 0;
+  transition: color 0.1s;
+}
+
+.add-property-btn:hover {
+  color: var(--text-primary);
+}
